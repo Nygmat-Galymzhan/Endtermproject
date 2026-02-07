@@ -1,0 +1,13 @@
+###
+GET http://localhost:8080/api/books
+
+###
+POST http://localhost:8080/api/books
+Content-Type: application/json
+
+{
+  "title": "Abai Zholy",
+  "author": "Mukhtar Auezov",
+  "type": "PRINTED",
+  "price": 5000.0
+}

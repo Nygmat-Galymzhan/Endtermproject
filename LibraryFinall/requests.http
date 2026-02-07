@@ -1,0 +1,10 @@
+### Factory Pattern тексеру (EBOOK)
+POST http://localhost:8080/api/books
+Content-Type: application/json
+
+{
+  "title": "Harry Potter",
+  "author": "J.K. Rowling",
+  "type": "EBOOK",
+  "price": 3000.0
+}
